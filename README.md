@@ -72,9 +72,33 @@ Visdenda is an automated SEO platform for small-site operators running content, 
 
 Everything profiled for Visdenda is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/visdenda-com/](https://apis.io/providers/visdenda-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (25)
 
-- [Visdenda API](https://apis.io/apis/visdenda-com/visdenda-api/) — Public API-key surface under /v1/ai. One scoped bearer key drives REST, MCP and A2A for Search Console and GA4 reads, audits, Content Health, keywords,…
+- [Visdenda A2a API](https://apis.io/apis/visdenda-com/visdenda-com-a2a-api/) — The a2a API from Visdenda, for a2a.
+- [Visdenda Admin API](https://apis.io/apis/visdenda-com/visdenda-com-admin-api/) — Admin resources, uploads
+- [Visdenda Agent API](https://apis.io/apis/visdenda-com/visdenda-com-agent-api/) — The agent API from Visdenda, for agent.
+- [Visdenda AI API](https://apis.io/apis/visdenda-com/visdenda-com-ai-api/) — External AI surface: Bearer API key, paginated reads and site onboarding (sites:write)
+- [Visdenda API Docs API](https://apis.io/apis/visdenda-com/visdenda-com-api-docs-api/) — The api-docs API from Visdenda, for api-docs.
+- [Visdenda Auth API](https://apis.io/apis/visdenda-com/visdenda-com-auth-api/) — The auth API from Visdenda, for auth.
+- [Visdenda Billing API](https://apis.io/apis/visdenda-com/visdenda-com-billing-api/) — Creem Billing webhooks and customer portal sessions
+- [Visdenda Consent API](https://apis.io/apis/visdenda-com/visdenda-com-consent-api/) — The consent API from Visdenda, for consent.
+- [Visdenda Content Health Email API](https://apis.io/apis/visdenda-com/visdenda-com-content-health-email-api/) — The content-health-email API from Visdenda, for content-health-email.
+- [Visdenda Docs API](https://apis.io/apis/visdenda-com/visdenda-com-docs-api/) — The docs API from Visdenda, for docs.
+- [Visdenda GitHub API](https://apis.io/apis/visdenda-com/visdenda-com-github-api/) — The github API from Visdenda, for github.
+- [Visdenda Health API](https://apis.io/apis/visdenda-com/visdenda-com-health-api/) — Health check
+- [Visdenda Marketing API](https://apis.io/apis/visdenda-com/visdenda-com-marketing-api/) — The marketing API from Visdenda, for marketing.
+- [Visdenda MCP API](https://apis.io/apis/visdenda-com/visdenda-com-mcp-api/) — The mcp API from Visdenda, for mcp.
+- [Visdenda OAuth API](https://apis.io/apis/visdenda-com/visdenda-com-oauth-api/) — The oauth API from Visdenda, for oauth.
+- [Visdenda Oauth2 API](https://apis.io/apis/visdenda-com/visdenda-com-oauth2-api/) — The oauth2 API from Visdenda, for oauth2.
+- [Visdenda Onboarding API](https://apis.io/apis/visdenda-com/visdenda-com-onboarding-api/) — The onboarding API from Visdenda, for onboarding.
+- [Visdenda Openapi.json API](https://apis.io/apis/visdenda-com/visdenda-com-openapi-json-api/) — The openapi.json API from Visdenda, for openapi.json.
+- [Visdenda Openapi.public.json API](https://apis.io/apis/visdenda-com/visdenda-com-openapi-public-json-api/) — The openapi.public.json API from Visdenda, for openapi.public.json.
+- [Visdenda Opportunity Email API](https://apis.io/apis/visdenda-com/visdenda-com-opportunity-email-api/) — The opportunity-email API from Visdenda, for opportunity-email.
+- [Visdenda Probe API](https://apis.io/apis/visdenda-com/visdenda-com-probe-api/) — The probe API from Visdenda, for probe.
+- [Visdenda SCIM API](https://apis.io/apis/visdenda-com/visdenda-com-scim-api/) — The scim API from Visdenda, for scim.
+- [Visdenda Seo API](https://apis.io/apis/visdenda-com/visdenda-com-seo-api/) — SEO sources, rules, sites and audit runs
+- [Visdenda UI API](https://apis.io/apis/visdenda-com/visdenda-com-ui-api/) — The ui API from Visdenda, for ui.
+- [Visdenda Waitlist API](https://apis.io/apis/visdenda-com/visdenda-com-waitlist-api/) — The waitlist API from Visdenda, for waitlist.
 
 ### Published properties
 
@@ -86,11 +110,40 @@ Event-driven and webhook contracts.
 
 - [Visdenda Com Webhooks](https://apis.io/asyncapis/visdenda-com/visdenda-com-webhooks/)
 
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Visdenda Agentic Access](https://apis.io/agentic-access/visdenda-com/visdenda-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetAdminBillingMoneyData](https://apis.io/schemas/visdenda-com/visdenda-com-get-admin-billing-money-data/)
+- [GetSeoMeResearchReportsIdData](https://apis.io/schemas/visdenda-com/visdenda-com-get-seo-me-research-reports-id-data/)
+- [GetSeoMeSitesIdAuditPreflightData](https://apis.io/schemas/visdenda-com/visdenda-com-get-seo-me-sites-id-audit-preflight-data/)
+- [GetSeoMeSitesIdEvidenceData](https://apis.io/schemas/visdenda-com/visdenda-com-get-seo-me-sites-id-evidence-data/)
+- [GetSeoMeSitesIdReadinessData](https://apis.io/schemas/visdenda-com/visdenda-com-get-seo-me-sites-id-readiness-data/)
+- [PostSeoToolsRunBody](https://apis.io/schemas/visdenda-com/visdenda-com-post-seo-tools-run-body/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Visdenda Com Context](https://apis.io/jsonld/visdenda-com/visdenda-com-context/)
+
 #### Overlays (1)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Visdenda Openapi Overlay](https://apis.io/overlays/visdenda-com/visdenda-com-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Visdenda API Rules](https://apis.io/rules/visdenda-com/visdenda-com-rules/)
 
 #### Security (3)
 
@@ -130,36 +183,36 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 53.7** — developing · rubric 0.45.0 · scored 2026-12-30
+**Kin Score 65.0** — strong · rubric 0.45.0 · scored 2026-12-30
 
 | Facet | Score |
 |---|---|
-| Discoverability | 83.3 |
-| Contract quality | 50.9 |
-| Contract governance | 16.4 |
-| Operational transparency | 47.1 |
-| Developer ergonomics | 69.1 |
-| Access clarity | 40.9 |
+| Discoverability | 75.0 |
+| Contract quality | 65.0 |
+| Contract governance | 80.9 |
+| Operational transparency | 50.0 |
+| Developer ergonomics | 69.8 |
+| Access clarity | 42.6 |
 
-**Agent readiness 63.8** — agent-ready (gated down from agent-native)
+**Agent readiness 73.5** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | — |
+| Agentic Access | unknown |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
-| Idempotency | documented (partial credit) |
+| Idempotency | verified |
 | Error Semantics | documented (partial credit) |
-| OpenAPI Examples | verified |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | verified |
 | Agent Skills | documented (partial credit) |
 | Well Known Catalog | yes |
 | Consent Identity | deployed |
 | Agent Card | conformant |
-| Dry Run Mode | — |
+| Dry Run Mode | yes |
 | Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | verified |
 | Dynamic Client Registration | yes |
