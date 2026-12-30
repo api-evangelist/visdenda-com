@@ -1,4 +1,4 @@
-# Visdenda Free MCP
+# Visdenda
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,135 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Visdenda Free MCP is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://visdenda.com/
+Visdenda is an automated SEO platform for small-site operators running content, affiliate, SaaS, shop or local sites. It joins Google Search Console, GA4, AI-search visibility, competitor and audit evidence per page, lets operators approve fixes and content, publishes changes through a CMS or GitHub pull request, and verifies what shipped. Agents can reach it over a REST API, A2A and an MCP server, including a free MCP server (listed in the MCP registry as Visdenda Free MCP) that needs no key, plus free SEO and AI-crawler checker tools. Visdenda is run by Bingcheng Lin, an individual operator (sole proprietor) based in China.
+
+**Areas:** Company · SEO · Search Console · Analytics · AI Visibility · MCP · AI Agents · Content Publishing
+
+## Visdenda on APIs.io
+
+Everything profiled for Visdenda is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/visdenda-com/](https://apis.io/providers/visdenda-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Visdenda API](https://apis.io/apis/visdenda-com/visdenda-api/) — Public API-key surface under /v1/ai. One scoped bearer key drives REST, MCP and A2A for Search Console and GA4 reads, audits, Content Health, keywords,…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Visdenda Com Webhooks](https://apis.io/asyncapis/visdenda-com/visdenda-com-webhooks/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Visdenda Openapi Overlay](https://apis.io/overlays/visdenda-com/visdenda-com-openapi-overlay/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Visdenda Authentication](https://apis.io/security/visdenda-com/visdenda-com-authentication/)
+- [Visdenda Domain Security](https://apis.io/security/visdenda-com/visdenda-com-domain-security/)
+- [Visdenda Vulnerability Disclosure](https://apis.io/security/visdenda-com/visdenda-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Visdenda Plans Pricing](https://apis.io/plans/visdenda-com/visdenda-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Visdenda Rate Limits](https://apis.io/rate-limits/visdenda-com/visdenda-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://visdenda.com/)
+- [Documentation](https://visdenda.com/docs)
+- [Getting started](https://visdenda.com/docs/quickstart)
+- [API reference](https://visdenda.com/docs/api)
+- [Pricing](https://visdenda.com/pricing)
+- [Support](https://visdenda.com/contact)
+- [Blog](https://visdenda.com/blog)
+- [Security](https://visdenda.com/security)
+- [Terms of service](https://visdenda.com/tos)
+- [Privacy policy](https://visdenda.com/privacy-policy)
+- [GitHub](https://github.com/Visdenda)
+
+## API Evangelist rating
+
+**Kin Score 53.7** — developing · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.3 |
+| Contract quality | 50.9 |
+| Contract governance | 16.4 |
+| Operational transparency | 47.1 |
+| Developer ergonomics | 69.1 |
+| Access clarity | 40.9 |
+
+**Agent readiness 63.8** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | documented (partial credit) |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | verified |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | deployed |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | full |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 32.0** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/visdenda-com/](https://apis.io/providers/visdenda-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Visdenda: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/visdenda-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
